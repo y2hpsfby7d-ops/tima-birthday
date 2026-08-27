@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>عيد ميلاد تامي ❤️</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffd1e5, #ff8fbd, #ffc4dc);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 25px;
+      overflow-x: hidden;
+    }
+
+    .hearts {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .heart {
+      position: absolute;
+      color: rgba(255,255,255,0.8);
+      font-size: 25px;
+      animation: float 6s linear infinite;
+    }
+
+    .heart:nth-child(1) { left: 10%; animation-delay: 0s; }
+    .heart:nth-child(2) { left: 30%; animation-delay: 2s; }
+    .heart:nth-child(3) { left: 55%; animation-delay: 1s; }
+    .heart:nth-child(4) { left: 75%; animation-delay: 3s; }
+    .heart:nth-child(5) { left: 90%; animation-delay: 4s; }
+
+    @keyframes float {
+      0% {
+        transform: translateY(100vh) scale(0.7);
+        opacity: 0;
+      }
+      20% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-10vh) scale(1.2);
+        opacity: 0;
+      }
+    }
+
+    .card {
+      width: 100%;
+      max-width: 650px;
+      background: rgba(255,255,255,0.94);
+      border-radius: 30px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 15px 45px rgba(170, 40, 100, 0.25);
+      position: relative;
+      z-index: 2;
+    }
+
+    .title {
+      color: #e51b76;
+      font-size: 34px;
+      font-weight: bold;
+      margin: 10px 0 5px;
+    }
+
+    .subtitle {
+      color: #777;
+      font-size: 18px;
+      margin-bottom: 18px;
+    }
+
+    .birthday-image {
+      width: 100%;
+      max-height: 600px;
+      object-fit: contain;
+      border-radius: 22px;
+      display: block;
+      margin: auto;
+      box-shadow: 0 8px 25px rgba(200, 30, 110, 0.18);
+    }
+
+    .message {
+      color: #b4145c;
+      font-size: 24px;
+      font-weight: bold;
+      line-height: 1.8;
+      margin: 25px 10px 10px;
+    }
+
+    .small-message {
+      color: #555;
+      font-size: 18px;
+      line-height: 1.8;
+      margin: 10px;
+    }
+
+    .love {
+      font-size: 40px;
+      margin-top: 15px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 13px 28px;
+      background: #e91e73;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-size: 18px;
+      font-weight: bold;
+      box-shadow: 0 6px 15px rgba(233,30,115,0.3);
+    }
+
+    .button:active {
+      transform: scale(0.96);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="hearts">
+    <div class="heart">❤️</div>
+    <div class="heart">💗</div>
+    <div class="heart">💕</div>
+    <div class="heart">💖</div>
+    <div class="heart">💗</div>
+  </div>
+
+  <div class="card">
+
+    <div class="title">
+      🎀 عيد ميلاد سعيد 🎀
+    </div>
+
+    <div class="subtitle">
+      لأحلى إنسانة في عمري ❤️
+    </div>
+
+    <img
+      class="birthday-image"
+      src="60E5E1E2-F30A-478A-A8C5-0130370A6FC5.png"
+      alt="عيد ميلاد سعيد تامي"
+    >
+
+    <div class="message">
+      كل عام وانتي بخير يا تامي ❤️
+      <br>
+      يا أحلى وأغلى إنسانة في حياتي
+    </div>
+
+    <div class="small-message">
+      ربي يخليكِ ليا ويفرح قلبك ديما،
+      وإن شاء الله كل عام نحتفل بيكِ ونكون جنبك.
+      <br>
+      نحبكككك يا عيوني 💗
+    </div>
+
+    <div class="love">
+      💕 🎀 💕
+    </div>
+
+    <a class="button" href="#">
+      إلى تامي ❤️
+    </a>
+
+  </div>
+
+</body>
+</html>
